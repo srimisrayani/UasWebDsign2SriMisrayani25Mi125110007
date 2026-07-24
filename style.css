@@ -1,0 +1,311 @@
+/* ======================================
+   RINDU KEBAB
+   STYLE.CSS
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    margin:0;
+    padding:0;
+    font-family:'Poppins',sans-serif;
+    background:#ffe4ec;
+    overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background:#ff4f87 !important;
+    border:none;
+    box-shadow:none !important;
+    margin:0;
+}
+
+.navbar-brand{
+    font-size:26px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:#fff !important;
+    margin-left:10px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:yellow !important;
+}
+
+/* Menu Aktif */
+.nav-link.active{
+    background:#fff;
+    color:#ff4f87 !important;
+    border-radius:25px;
+    padding:8px 15px;
+    font-weight:bold;
+}
+
+/* =========================
+   NAVBAR - MOBILE
+========================= */
+@media (max-width:991px){
+
+    .navbar-collapse{
+        background:#ff4f87;
+        margin:0 -15px;
+        padding:10px 20px 15px;
+        box-shadow:0 8px 12px rgba(0,0,0,.15);
+    }
+
+    .navbar-nav{
+        width:100%;
+    }
+
+    .nav-item{
+        width:100%;
+    }
+
+    .nav-link{
+        display:block;
+        margin-left:0;
+        padding:12px 10px;
+        border-bottom:1px solid rgba(255,255,255,.15);
+    }
+
+    .nav-item:last-child .nav-link{
+        border-bottom:none;
+    }
+
+    .nav-link.active{
+        border-radius:8px;
+    }
+
+    .navbar-toggler{
+        color:#fff;
+        border-color:rgba(255,255,255,.5);
+    }
+}
+/* =========================
+   HERO
+========================= */
+.hero{
+    background:linear-gradient(135deg,#ffe4ec,#ffd4e5);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding-top:120px;
+    padding-bottom:80px;
+    overflow:hidden;
+}
+.hero img{
+    width:550px;
+    max-width:100%;
+    border:none;
+    box-shadow:none;
+}
+
+.hero h1{
+    font-size:75px;
+    font-weight:800;
+    color:#ff2f75;
+    text-shadow:
+    -3px -3px 0 #fff,
+     3px -3px 0 #fff,
+    -3px 3px 0 #fff,
+     3px 3px 0 #fff;
+}
+
+.hero p{
+    font-size:23px;
+    color:#444;
+    line-height:1.8;
+}
+
+/* =========================
+   HALAMAN
+========================= */
+
+.page{
+    display: none;
+    min-height: 100vh;
+    padding: 100px 0 50px;
+}
+
+.page.active{
+    display: block;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-20px);
+    box-shadow:0 15px 25px rgba(0,0,0,.2);
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card-body h4{
+    color:#ff4f87;
+    font-weight:bold;
+}
+
+.text-danger{
+    color:#ff0066 !important;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn-danger{
+    background:#ff4f87;
+    border:none;
+}
+
+.btn-danger:hover{
+    background:#ff1f68;
+}
+
+.btn-success{
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* =========================
+   CAROUSEL
+========================= */
+
+.carousel img{
+    height:420px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+/* =========================
+   FAQ
+========================= */
+
+.card-header{
+    background:#ffb6c1;
+}
+
+.card-header a{
+    color:#333;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:50px;
+}
+
+footer .card{
+    border-radius:20px 20px 0 0;
+}
+
+.faq-title{
+    background:#ffd6e3;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.faq-content{
+    display:none;
+    background:#fff;
+}
+
+/* ===== HALAMAN KONTAK ===== */
+
+#kontak{
+    background:#fff8fb;
+}
+
+#kontak .card{
+    border-radius:18px;
+    transition:.3s;
+}
+
+#kontak .card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+#kontak iframe{
+    border-radius:15px;
+}
+
+#kontak .btn-success{
+    border-radius:30px;
+    font-weight:bold;
+}
+
+#kontak h1{
+    font-size:45px;
+    font-weight:bold;
+}
+
+#kontak p{
+    font-size:17px;
+}
+.carousel-control-prev,
+.carousel-control-next{
+    width: 10%;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 20px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.card img{
+    height:200px;
+}
+
+.carousel img{
+    height:250px;
+}
+
+}
